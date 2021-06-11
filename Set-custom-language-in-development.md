@@ -3,10 +3,9 @@ If you want to change the default language `'en-US'` to any other, you must upda
 Example:
 
 ```json
- "architect": {`
-        `"build": {`
-          `"builder": "@angular-devkit/build-angular:browser",`
-          `"options": {`
-            `"localize": ["zh"],
-            ...
+ "architect": {
+        "build": {
+          "builder": "@angular-devkit/build-angular:browser",
+          "options": {
+            "localize": ["zh"],
 ```
